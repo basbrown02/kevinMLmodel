@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Local env/config
+.env
+.env.local
+
+# Large/secret artifacts (don’t push)
+patch_cache.pt
+energy_grid_best_unseen.ts
+
+# OS/IDE
+.DS_Store
+.vscode/

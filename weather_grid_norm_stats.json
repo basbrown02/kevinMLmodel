@@ -1,0 +1,8 @@
+{
+  "channels": [
+    "prcp",
+    "wspd",
+    "rs_hs_kwh"
+  ],
+  "note": "per_patch_anomaly=True; no global z-score applied."
+}
